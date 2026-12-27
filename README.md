@@ -40,3 +40,14 @@
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=f55742&height=120&section=footer"/>
 
+
+
+### SOBRE MIM:
+
+Desenvolvedor Full Stack Júnior, no 5º período de Análise e Desenvolvimento de Sistemas (ADS) na IBMR, com formatura prevista para jul/2027. Atuo como freelancer desde jan/2024. Rio de Janeiro/RJ.
+
+### PROJETOS EM DESTAQUE:
+
+- [to-do-list-react](https://github.com/EndreusVP/to-do-list-react) — lista de tarefas em React e Vite para adicionar, listar e remover itens.
+- [API-PRODUTOS](https://github.com/EndreusVP/API-PRODUTOS) — API de produtos em Node.js e Express, com frontend em HTML, CSS e JavaScript.
+- [lista-de-tarefas-com-API](https://github.com/EndreusVP/lista-de-tarefas-com-API) — lista de tarefas full stack com API em Node.js e Express.
