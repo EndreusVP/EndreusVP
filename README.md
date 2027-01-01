@@ -9,6 +9,7 @@
 <img align="left" width="50px" style="padding-right: 10px;" title="html" alt="html" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
 <img align="left" width="50px" style="padding-right: 10px;" title="css" alt="css" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
 <img align="left" width="50px" style="padding-right: 10px;" title="javascript" alt="javascript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+<img align="left" width="50px" style="padding-right: 10px;" title="react" alt="react" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
 <br/>
 <br/>
  
@@ -16,10 +17,11 @@
 
 <img align="left" width="50px" style="padding-right: 10px;" title="mysql" alt="mysql" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />         
 <img align="left" width="50px" style="padding-right: 10px;" title="java" alt="java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+<img align="left" width="50px" style="padding-right: 10px;" title="spring boot" alt="spring boot" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
 <br/>
 <br/>
           
-### TOLLS:
+### FERRAMENTAS:
 <img align="left" width="50px" style="padding-right: 10px;" title="vscode" alt="vscode" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
 <img align="left" width="50px" style="padding-right: 10px;" title="git" alt="git" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
 <img align="left" width="50px" style="padding-right: 10px;" title="github" alt="github" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
@@ -30,7 +32,6 @@
 
 ### ESTUDANDO:
 <img align="left" width="50px" style="padding-right: 10px;" title="python" alt="python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-<img align="left" width="50px" style="padding-right: 10px;" title="react" alt="react" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
 <br/>
 <br/>
 
